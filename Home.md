@@ -28,6 +28,10 @@ To use the library in a site, leave this wiki: read `/llms.txt` on https://figat
 git clone https://github.com/mojo-molotov/figatellultimate.wiki.git
 ```
 
+## Life of an entry
+
+`.claude/skills/research-wiki/SKILL.md` in the repository says when to read and write here, and has the command that searches, checks and publishes these pages. An entry proven twice moves into a test, a tool or a skill, and shrinks to a link. A rule removed from a skill leaves its reason in [Dead-ends](Dead-ends).
+
 ## Entry format
 
 `## <claim, as one sentence>` then `date`, `evidence` or `redo`, `consequence`, and `stale when` if known. One claim per entry. Correct or delete a false entry: never stack a second one on it.

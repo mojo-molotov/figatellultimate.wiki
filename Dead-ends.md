@@ -22,3 +22,10 @@
 - date: 2026-12-23
 - evidence: one diff came back as 611 lines out of 15,098, and 190 of 305 diffs of pull requests were cut, without the reader noticing.
 - consequence: a review that read a cut diff is not a review. Compare the line count with `--stat`.
+
+## The LLM Wiki application is too heavy to feed a repository's wiki
+- date: 2026-12-23
+- tried: reading [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) at `e08cfce65aad`, documents and page schema, nothing installed nor run.
+- evidence: a desktop application (Tauri, about 3.6 MB of TypeScript and 1.3 MB of Rust sources) that reads documents through a model provider of its own, one to configure, then answers through a local server or MCP. GPL-3.0. Each contributor would need it running.
+- consequence: an agent already at work reads and writes Markdown by itself, so the application adds a second model and no knowledge. Its method was kept: work a fact into the existing pages, file good answers back, look for contradictions regularly.
+- stale when: this wiki outgrows a word search (hundreds of pages). Look at a local Markdown search engine first.

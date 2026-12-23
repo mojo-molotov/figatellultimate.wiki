@@ -38,7 +38,7 @@ git clone https://github.com/mojo-molotov/figatellultimate.wiki.git
 
 ## Writing, whatever your tool
 
-1. Search first: the entry may exist.
+1. Search first. Work the fact into the entries it touches: confirm, correct or link them. Add an entry only for what none covers.
 2. Edit the Markdown files of the clone. A new page needs its row in the table above.
-3. Check, then publish, from a checkout of the repository: `node .claude/skills/research-wiki/scripts/wiki.mts publish '<message>'`. Until the default branch has that script, push with git after rereading the contract.
+3. Check, then publish, from a checkout of the repository: `node .claude/skills/research-wiki/scripts/wiki.mts publish '<kind>: <what>'`. Kinds: measure, dead-end, platform, read, correct, remove, index. The git history is the log: there is no log page. Until the default branch has that script, push with git after rereading the contract.
 4. A long answer given to your user is a good source: when it explained, measured or compared something that will be asked again, keep the claim and its evidence, never the conversation.
